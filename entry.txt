@@ -1,0 +1,6 @@
+72-HOUR $0 TO $500 PLAYBOOK: sell 5 one-page sites at $100 each, paid on delivery via a Stripe payment link.
+HOUR 0–2 DEMO: Pick dentists. In Claude build a one-page site for a fictional dentist: booking button, services, reviews. Host free on Netlify.
+HOUR 2–6 OUTREACH: Google Maps → 30 dentists with no site or a broken one. Email each: "Hi Dr. [Name], patients searching 'dentist near me' book your competitor — you have no booking page. I built you a one-page site: [demo link]. Yours for $100, live in 24h, pay only when it's live. Reply YES and I'll swap in your details today."
+HOUR 6–24 CLOSE 2: Build each YES buyer's site in Claude, deploy on Netlify, send the Stripe link, hand over after payment. $200 banked.
+HOUR 24–48 REPEAT: Same script to 30 more dentists and 30 roofers, demo swapped to their niche. Close 2 more. $400.
+HOUR 48–72 CLOSE 1: Final site, collect $100. Total $500. If a buyer stalls, sell a $100 Google Business Profile setup instead — same script.
